@@ -26,3 +26,19 @@ const person = {
  const num = 50;
  const table = seriese.map(n => n * num);
  console.log(table);
+
+
+ class Person {
+    constructor(uName,uAge){
+        this.name = uName;
+        this.age = uAge;
+    }
+    details(){
+        console.log(`The Age of ${this.name} is ${this.age} years.`);
+    }
+ }
+
+ const p = new Person("Dinesh",24);
+ const q = new Person("Ramesh",26);
+ p.details();
+ q.details();
